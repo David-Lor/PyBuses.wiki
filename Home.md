@@ -2,8 +2,9 @@ Welcome to the PyBuses wiki!
 
 ## Index
 
-- [Assets](Assets.md)
-- [Functions](Functions.md)
-    - [Getters](Getters.md)
-    - [Setters](Setters.md)
-    - [Deleters](Deleters.md)
+- [Assets](Assets)
+- [PyBuses Class](PyBusesClass)
+- [Functions](Functions)
+    - [Getters](Getters)
+    - [Setters](Setters)
+    - [Deleters](Deleters)

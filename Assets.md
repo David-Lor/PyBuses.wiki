@@ -18,7 +18,7 @@ This object should be threated as a concrete transport service, i.e.:
 Each one of these services would have a PyBuses object, with their getters, setters and deleters, 
 used by all the available methods like Get Buses, Get Stop, Set Stop...
 
-Please refer to the [PyBuses Class](PyBusesClass.md) page to learn more about the basic usage of this class, 
+Please refer to the [PyBuses Class](PyBusesClass) page to learn more about the basic usage of this class, 
 which is the core of PyBuses.
 
 ## Stops

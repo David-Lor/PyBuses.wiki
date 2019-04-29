@@ -4,9 +4,9 @@ to work with the data required by the framework. PyBuses run them when required.
 Both Stops and Buses have their own Getters, Setters and Deleters, so a total of 6 different 
 groups of functions can be provided.
 
-- [**Getters**](Getters.md) read data from a data source.
-- [**Setters**](Setters.md) save data to a data source (usually a source that can be read by a Getter).
-- [**Deleters**](Deleters.md) remove data from a data source (usually a source that is used as a Setter).
+- [**Getters**](Getters) read data from a data source.
+- [**Setters**](Setters) save data to a data source (usually a source that can be read by a Getter).
+- [**Deleters**](Deleters) remove data from a data source (usually a source that is used as a Setter).
 
 - Examples of Getters include retrieving Stop info or real-time Buses arriving to a Stop, using an external API.
 - Examples of Setters include saving Stop data (id, name, location) to a local database.
